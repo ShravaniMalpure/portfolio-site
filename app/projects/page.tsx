@@ -7,6 +7,7 @@ export const metadata: Metadata = { title: "Projects | Shravani Malpure" };
 export default function ProjectsPage() {
   return (
     <section className="wrap section">
+      <span className="kicker" style={{color:"var(--accent)",fontWeight:700,letterSpacing:".14em",textTransform:"uppercase",fontSize:".78rem"}}>Portfolio</span>
       <h1>Projects</h1>
       <p className="lead">
         Eleven end-to-end analytics projects covering SQL, Python, Excel and Power BI.

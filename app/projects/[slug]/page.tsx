@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import Gallery from "@/components/Gallery";
 import { PROJECTS, repoUrl, isPlaceholder } from "@/lib/data";
 
 export function generateStaticParams() {
@@ -22,7 +23,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const next = PROJECTS[i + 1];
   const repo = repoUrl(p);
   return (
-    <article className="wrap section">
+    <article className="wrap section detail">
       <Link href="/projects" className="back">&larr; All projects</Link>
       <div className="meta"><span>Project {p.num}</span><span>{p.category}</span></div>
       <h1>{p.title}</h1>
@@ -36,15 +37,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <ul className="tags">{p.tech.map((t) => <li key={t}>{t}</li>)}</ul>
 
       <h2>Charts and dashboards</h2>
-      <div className="gallery">
-        {p.images.map((im) => (
-          <figure key={im.src}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.caption} loading="lazy" /></a>
-            <figcaption>{im.caption}</figcaption>
-          </figure>
-        ))}
-      </div>
+      <Gallery images={p.images} />
 
       <div className="actions">
         {isPlaceholder(repo)
