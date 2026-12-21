@@ -55,3 +55,7 @@ vercel --prod   # production deploy
 - Charts for projects 02, 03 and 11 were drawn from those projects' real output files with `scripts/make_charts.py` (those projects have no chart images of their own). Other images are copied from each project's own reports.
 - Resume facts (education, internship, dashboards, skills) come directly from the resume. Nothing else is invented.
 - Your phone number is on your resume but is not shown on the website. Add it to `data/site.json` and `app/page.tsx` only if you want it public.
+
+## Profile photo
+
+Drop your photo at `public/profile.jpg` (exact filename, lowercase). Use a square image, about 600x600 px, face centred, under 300 KB. It is cropped to a circle in the hero card and the About section. If the file is missing, your initials are shown instead.

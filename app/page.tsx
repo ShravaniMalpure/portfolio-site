@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE, RESUME, PROJECTS, isPlaceholder } from "@/lib/data";
 import ProjectCard from "@/components/ProjectCard";
+import Avatar from "@/components/Avatar";
 import Reveal from "@/components/Reveal";
 import { iconFor, Arrow, File, Mail } from "@/components/Icons";
 
@@ -37,7 +38,7 @@ export default function Home() {
               </div>
             </div>
             <aside className="hero-card" aria-label="Quick profile">
-              <div className="avatar" aria-hidden>{initials}</div>
+              <Avatar initials={initials} name={SITE.name} size={112} />
               <h3>{SITE.name}</h3>
               <p className="muted">{SITE.role}</p>
               <ul className="facts">
@@ -60,7 +61,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="wrap section">
-        <Reveal><Head kicker="About" title="About me" /><p className="lead narrow">{SITE.summary}</p></Reveal>
+        <Reveal><div className="about"><Avatar initials={initials} name={SITE.name} size={132} className="about-av" /><div><Head kicker="About" title="About me" /><p className="lead narrow">{SITE.summary}</p></div></div></Reveal>
       </section>
 
       <section id="skills" className="wrap section">
