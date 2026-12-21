@@ -1,0 +1,457 @@
+[
+  {
+    "num": "01",
+    "slug": "retailiq",
+    "folder": "01-retailiq",
+    "title": "Retail Sales, Margin & Inventory Analytics",
+    "category": "SQL & Data Modeling",
+    "summary": "A multi-location retail analytics project that shows which products and stores drive profit, what is eroding margin, where stockouts and overstock risk sit, and what to reorder first.",
+    "highlights": [
+      "Star-schema model in PostgreSQL with a quarantine step for bad records and an idempotent load",
+      "17 SQL queries: KPIs, Pareto, margin bridge, stockouts, slow movers, reorder alerts, forecast accuracy",
+      "Forecast baselines tested on a chronological holdout (about 24.8% WAPE vs 28.7% for naive)",
+      "35 automated tests; dashboard in Streamlit; Power BI model and DAX written as a blueprint"
+    ],
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "Python",
+      "pandas",
+      "Streamlit",
+      "Power BI (blueprint)",
+      "pytest",
+      "Docker"
+    ],
+    "images": [
+      {
+        "src": "/projects/retailiq/01_sales_and_margin.png",
+        "caption": "Net sales and margin over time"
+      },
+      {
+        "src": "/projects/retailiq/02_margin_bridge.png",
+        "caption": "Margin bridge: discount effect vs cost effect"
+      },
+      {
+        "src": "/projects/retailiq/03_pareto.png",
+        "caption": "Pareto of SKUs by net sales"
+      },
+      {
+        "src": "/projects/retailiq/04_forecast_wape.png",
+        "caption": "Forecast baseline error (WAPE)"
+      }
+    ],
+    "caveat": "Power BI .pbix is not included; the Power BI model and DAX are specified in the project but not run in Desktop.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "retailiq-sales-analytics",
+    "liveDemo": null
+  },
+  {
+    "num": "02",
+    "slug": "finsight",
+    "folder": "02-finsight",
+    "title": "Payment Reconciliation Analytics",
+    "category": "SQL & Data Modeling",
+    "summary": "Reconciles four sources (payments, settlement lines, refunds, bank ledger) for a fictional payment processor, labels every mismatch with a reason code, and ranks unresolved items for review.",
+    "highlights": [
+      "Raw, quarantine and analytics layers in PostgreSQL with a reconciliation engine and as-of dates",
+      "18 SQL questions: settlement gaps, aging of exceptions, fee checks, time to settle, bank reconciliation",
+      "Injected issues (duplicates, over-settlement and more) compared with what the SQL recovered",
+      "45 automated tests including a hand-calculated 21-transaction fixture"
+    ],
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "Python",
+      "Streamlit",
+      "Power BI (export)",
+      "pytest",
+      "Docker"
+    ],
+    "images": [
+      {
+        "src": "/projects/finsight/01_reconciliation_rate.png",
+        "caption": "Reconciliation rate by processor (INR)"
+      },
+      {
+        "src": "/projects/finsight/02_settlement_outcomes.png",
+        "caption": "Non-exact reconciliation outcomes (INR)"
+      }
+    ],
+    "caveat": "Charts were drawn from the project's real query outputs. Docker Compose, CI and Power BI were not executed by the author.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "finsight-financial-analytics",
+    "liveDemo": null
+  },
+  {
+    "num": "03",
+    "slug": "opspulse",
+    "folder": "03-opspulse",
+    "title": "Delivery Operations Analytics",
+    "category": "Operations Analytics",
+    "summary": "Finds where and why deliveries run late in a fictional last-mile network: carrier and hub performance, failed-delivery reasons, cost per delivery, capacity pressure and lanes that need review.",
+    "highlights": [
+      "Star schema with 14 documented SQL questions and an as-of function that separates completed from open overdue shipments",
+      "Fair carrier comparison that accounts for service mix",
+      "5-page Streamlit dashboard over a Parquet snapshot; Power BI DAX measures included",
+      "Measured before/after index benchmark with EXPLAIN plans"
+    ],
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "Python",
+      "pandas",
+      "Streamlit",
+      "Parquet",
+      "Power BI (DAX)",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/opspulse/01_carrier_on_time.png",
+        "caption": "On-time rate by carrier"
+      },
+      {
+        "src": "/projects/opspulse/02_hub_on_time.png",
+        "caption": "On-time rate by hub"
+      },
+      {
+        "src": "/projects/opspulse/03_exception_pareto.png",
+        "caption": "Failed-delivery reasons Pareto"
+      }
+    ],
+    "caveat": "Charts were drawn from the project's real query outputs. The .pbix file is not included.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "opspulse-logistics-ops",
+    "liveDemo": null
+  },
+  {
+    "num": "04",
+    "slug": "churn-retention",
+    "folder": "04-churn-retention",
+    "title": "Customer Churn & Retention Analysis",
+    "category": "Customer Analytics",
+    "summary": "Looks at where and when subscribers leave, how plans and promotions compare, and how well a simple logistic regression baseline can flag next-month churn.",
+    "highlights": [
+      "Cohort retention, survival and hazard curves built with DuckDB SQL",
+      "Month-12 retention: 50.2% (basic), 54.5% (standard), 62.9% (premium)",
+      "Honest model result: beats trivial baselines but is a weak screen (F1 0.145)",
+      "Right-censoring handled explicitly; chronological train/validation/test split"
+    ],
+    "tech": [
+      "Python",
+      "DuckDB SQL",
+      "pandas",
+      "scikit-learn",
+      "matplotlib",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/churn-retention/01_retention_heatmap.png",
+        "caption": "Cohort retention heatmap"
+      },
+      {
+        "src": "/projects/churn-retention/02_survival_by_plan.png",
+        "caption": "Survival curves by plan"
+      },
+      {
+        "src": "/projects/churn-retention/03_hazard_promo.png",
+        "caption": "Churn hazard, promo vs no promo"
+      },
+      {
+        "src": "/projects/churn-retention/04_churn_reasons.png",
+        "caption": "Cancellation reasons"
+      }
+    ],
+    "caveat": "",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "churn-retention-analysis",
+    "liveDemo": null
+  },
+  {
+    "num": "05",
+    "slug": "hr-attrition",
+    "folder": "05-hr-workforce-attrition",
+    "title": "HR Workforce & Attrition Analytics",
+    "category": "People Analytics",
+    "summary": "Tracks headcount, hires, departures and turnover for a fictional company, with tenure bands, department and level views, and privacy suppression for small groups.",
+    "highlights": [
+      "Headcount reconciles (opening + hires - departures = closing) in all 23 months",
+      "Trailing-12-month turnover and tenure-band views built in DuckDB SQL",
+      "k=10 suppression demonstrated on small department-level cells",
+      "28 tests; Power BI blueprint with 4 report pages and DAX"
+    ],
+    "tech": [
+      "Python",
+      "DuckDB SQL",
+      "pandas",
+      "matplotlib",
+      "Power BI (blueprint)",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/hr-attrition/01_headcount.png",
+        "caption": "Headcount over time"
+      },
+      {
+        "src": "/projects/hr-attrition/02_hires_departures.png",
+        "caption": "Hires vs departures"
+      },
+      {
+        "src": "/projects/hr-attrition/03_turnover_dept_tenure.png",
+        "caption": "Turnover by department and tenure"
+      }
+    ],
+    "caveat": "Descriptive analytics only, not an employee decision tool. The .pbix is not included.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "hr-workforce-attrition",
+    "liveDemo": null
+  },
+  {
+    "num": "06",
+    "slug": "rfm",
+    "folder": "06-rfm-segmentation",
+    "title": "Customer Segmentation with RFM",
+    "category": "Customer Analytics",
+    "summary": "Scores e-commerce customers on recency, frequency and monetary value with SQL, names nine segments, cross-checks with K-means and proposes marketing actions that can be tested.",
+    "highlights": [
+      "Cleaning rules for duplicates, guest IDs and refunds before scoring",
+      "Quintile scores and 9 named segments; K-means with silhouette and stability checks",
+      "3,511 customers scored in the simulated run",
+      "20 tests with a hand-calculated 11-order fixture; visual memo and executed notebook"
+    ],
+    "tech": [
+      "Python",
+      "DuckDB SQL",
+      "pandas",
+      "scikit-learn",
+      "Jupyter",
+      "matplotlib",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/rfm/01_segment_share.png",
+        "caption": "Customer segment share"
+      },
+      {
+        "src": "/projects/rfm/02_rfm_grid.png",
+        "caption": "RFM grid"
+      },
+      {
+        "src": "/projects/rfm/03_kmeans_silhouette.png",
+        "caption": "K-means silhouette by k"
+      }
+    ],
+    "caveat": "",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "rfm-customer-segmentation",
+    "liveDemo": null
+  },
+  {
+    "num": "07",
+    "slug": "marketing-roi",
+    "folder": "07-marketing-roi-funnel",
+    "title": "Marketing ROI & Funnel Analytics",
+    "category": "Marketing Analytics",
+    "summary": "Compares channels and campaigns on return on ad spend, shows where the funnel leaks, tracks weekly spend pacing and tests how much attribution rules change the answer.",
+    "highlights": [
+      "Last-click attribution with a 7-day lookback, plus lookback sensitivity (1, 7, 28 days)",
+      "Paid-channel ROAS from 3.1 (display) to 5.6 (affiliate) at an assumed 40% margin",
+      "Zero-spend channels reported as undefined ROAS, not zero",
+      "Excel workbook with live formulas and charts; 19 tests"
+    ],
+    "tech": [
+      "Python",
+      "DuckDB SQL",
+      "pandas",
+      "Excel (openpyxl)",
+      "matplotlib",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/marketing-roi/01_channel_roas.png",
+        "caption": "ROAS by paid channel"
+      },
+      {
+        "src": "/projects/marketing-roi/02_funnel_rates.png",
+        "caption": "Funnel conversion rates"
+      },
+      {
+        "src": "/projects/marketing-roi/03_weekly_pacing.png",
+        "caption": "Weekly spend pacing"
+      }
+    ],
+    "caveat": "Excel formulas were recalculated in LibreOffice, not opened in Excel itself.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "marketing-roi-funnel",
+    "liveDemo": null
+  },
+  {
+    "num": "08",
+    "slug": "stock-dashboard",
+    "folder": "08-indian-stock-dashboard",
+    "title": "Stock Market Dashboard (Simulated Data)",
+    "category": "Dashboards & Visualization",
+    "summary": "Turns daily price and volume data for five fictional symbols into returns, moving averages, volatility and drawdown, with a filterable HTML dashboard that needs no server.",
+    "highlights": [
+      "Return, drawdown, volatility and moving-average calculations with no look-ahead",
+      "Static interactive dashboard with symbol and date filters",
+      "17 tests, including a check that the dashboard's JavaScript matches pandas",
+      "Clear note that symbols are fictional, not NSE/BSE data, and not investment advice"
+    ],
+    "tech": [
+      "Python",
+      "pandas",
+      "JavaScript",
+      "HTML",
+      "matplotlib",
+      "unittest"
+    ],
+    "images": [
+      {
+        "src": "/projects/stock-dashboard/01_cumulative_return.png",
+        "caption": "Cumulative return by symbol"
+      },
+      {
+        "src": "/projects/stock-dashboard/02_drawdown.png",
+        "caption": "Drawdown"
+      },
+      {
+        "src": "/projects/stock-dashboard/03_volatility.png",
+        "caption": "Rolling volatility"
+      }
+    ],
+    "caveat": "Prices are simulated for fictional symbols, not real market data.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "indian-stock-dashboard",
+    "liveDemo": null
+  },
+  {
+    "num": "09",
+    "slug": "excel-mis",
+    "folder": "09-excel-mis-reporting",
+    "title": "Automated Excel MIS Reporting",
+    "category": "Excel & MIS Reporting",
+    "summary": "A tool that turns four CSV inputs into a formula-driven Excel MIS workbook: actual vs target by region, team and day, exceptions, and a reconciliation sheet.",
+    "highlights": [
+      "Workbook with Summary, Targets vs Actual, Daily, Charts, Exceptions and Reconciliation sheets",
+      "Bad rows are quarantined with the rule that failed, not silently dropped",
+      "2,860 formula cells recalculated in LibreOffice with 0 differences from pandas",
+      "24 tests; month and ISO-week reports"
+    ],
+    "tech": [
+      "Advanced Excel",
+      "Python",
+      "pandas",
+      "openpyxl",
+      "LibreOffice (verification)",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/excel-mis/summary.png",
+        "caption": "Summary sheet"
+      },
+      {
+        "src": "/projects/excel-mis/targets_vs_actual.png",
+        "caption": "Targets vs actual with conditional formats"
+      },
+      {
+        "src": "/projects/excel-mis/charts.png",
+        "caption": "Charts sheet"
+      }
+    ],
+    "caveat": "Previews are LibreOffice renders of the generated workbook. A fictional company is used.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "excel-mis-reporting",
+    "liveDemo": null
+  },
+  {
+    "num": "10",
+    "slug": "sql-case-study",
+    "folder": "10-sql-business-case-study",
+    "title": "SQL Business Case Study: Online Marketplace",
+    "category": "SQL & Data Modeling",
+    "summary": "Answers 18 business questions about a fictional online marketplace in PostgreSQL, using joins, CTEs, window functions, cohort retention and a measured index test.",
+    "highlights": [
+      "18 documented queries: RANK, LAG/LEAD, NTILE, rolling averages, gaps-and-islands and more",
+      "Join fan-out control and EXPLAIN ANALYZE",
+      "Index test: a customer-history lookup went from about 1.5 ms to 0.07 ms on one machine",
+      "About 24,000 orders and 56,800 order lines of generated data"
+    ],
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "Python",
+      "Docker",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/sql-case-study/01_rolling_revenue.png",
+        "caption": "Rolling revenue"
+      },
+      {
+        "src": "/projects/sql-case-study/02_cohort_retention.png",
+        "caption": "Cohort retention"
+      },
+      {
+        "src": "/projects/sql-case-study/03_refund_rate_by_category.png",
+        "caption": "Refund rate by category"
+      }
+    ],
+    "caveat": "Benchmark numbers come from one machine and vary between runs.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "sql-business-case-study",
+    "liveDemo": null
+  },
+  {
+    "num": "11",
+    "slug": "dq-toolkit",
+    "folder": "11-data-quality-etl-toolkit",
+    "title": "Data Quality & ETL Monitoring Toolkit",
+    "category": "Data Engineering Basics",
+    "summary": "A small framework that checks incoming files against YAML rules, quarantines bad rows, blocks batches that break thresholds and produces an HTML quality report.",
+    "highlights": [
+      "11 rule types: schema, not-null, unique, foreign key, range, freshness, volume and more",
+      "Catches a renamed column, orphan customer IDs, stale files and volume spikes in simulated batches",
+      "Re-runs load nothing twice (idempotent); exit codes show failure",
+      "24 tests; static HTML report"
+    ],
+    "tech": [
+      "Python",
+      "DuckDB",
+      "YAML",
+      "pandas",
+      "pytest"
+    ],
+    "images": [
+      {
+        "src": "/projects/dq-toolkit/01_batch_status.png",
+        "caption": "Daily batches, failed batches in red"
+      },
+      {
+        "src": "/projects/dq-toolkit/02_quarantine_rate.png",
+        "caption": "Quarantined rows per batch"
+      }
+    ],
+    "caveat": "Charts were drawn from the project's real quality-trend output. Defects are injected by the generator.",
+    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "status": "complete",
+    "repoName": "data-quality-etl-toolkit",
+    "liveDemo": null
+  }
+]

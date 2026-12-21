@@ -1,0 +1,19 @@
+{
+  "_note": "Edit this file to change your name, links and contact details. Anything marked REPLACE_ME must be replaced before you deploy.",
+  "name": "Shravani Malpure",
+  "role": "Entry-level Data Analyst",
+  "tagline": "I clean, analyze and visualize data with Excel, SQL and Power BI, so teams can make decisions with confidence.",
+  "summary": "Entry-level Data Analyst with a strong foundation in Excel, MIS reporting, Power BI, and SQL. Skilled in cleaning, analyzing, and visualizing data to generate insights and support data-driven decision making. Interested in collaborating on meaningful analytical work in fast-paced environments.",
+  "email": "shravanimalpure11@gmail.com",
+  "location": "Nashik, India",
+  "siteUrl": "https://REPLACE_ME.vercel.app",
+  "social": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shravani-malpure", "placeholder": false },
+    { "label": "GitHub", "url": "https://github.com/Shravani1001", "placeholder": false },
+    { "label": "Email", "url": "mailto:shravanimalpure11@gmail.com", "placeholder": false },
+    { "label": "Resume (PDF)", "url": "/Shravani-Malpure-Data-Analyst-Resume.pdf", "placeholder": false },
+    { "label": "Kaggle", "url": "https://www.kaggle.com/REPLACE_ME", "placeholder": true },
+    { "label": "Tableau / Power BI Public", "url": "https://REPLACE_ME", "placeholder": true }
+  ],
+  "githubUsername": "Shravani1001"
+}

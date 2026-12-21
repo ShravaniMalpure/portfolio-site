@@ -1,0 +1,48 @@
+{
+  "skills": [
+    { "group": "Core tools", "items": ["Advanced MS Excel", "Power BI", "SQL", "Google Sheets", "MS PowerPoint", "MS Outlook"] },
+    { "group": "Functional skills", "items": ["Data Analysis", "Data Cleaning", "MIS Reporting", "Report Generation", "Business Analysis", "Data Visualization", "Dashboard Management", "Business Communication"] },
+    { "group": "Interpersonal skills", "items": ["Analytical Thinking", "Problem-Solving", "Communication", "Client Management", "Presentation Skills", "Data Storytelling", "Team Collaboration"] }
+  ],
+  "projectsFromResume": [
+    {
+      "title": "Sales Performance & Profitability Dashboard",
+      "tool": "Advanced Excel",
+      "year": "2026",
+      "points": [
+        "Built an interactive Excel dashboard to track revenue, profit, and regional sales performance across 17 European countries.",
+        "Monitored core financial KPIs, including $645K in revenue and a 45.9% gross margin, across 2,700+ orders.",
+        "Identified the Online Store (40% share) and the UK as the top-performing sales channel and market."
+      ]
+    },
+    {
+      "title": "Mobile Sales Analytics Dashboard",
+      "tool": "Power BI",
+      "year": "2026",
+      "points": [
+        "Built an interactive Power BI dashboard to analyze mobile sales trends across brands, cities, payment methods, and time periods.",
+        "Evaluated 3,800+ transactions across multiple brands and cities using dynamic visual filters.",
+        "Highlighted Delhi and Mumbai (~43% of revenue) alongside Apple and Samsung as top regional and brand drivers."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Engineer Intern (Trainee)",
+      "org": "Sumago Infotech Pvt. Ltd.",
+      "period": "Jan 2026 – Jun 2026",
+      "points": [
+        "Completed hands-on training in software development using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).",
+        "Managed structured data and performed database queries/operations to support application reporting and backend reliability."
+      ]
+    }
+  ],
+  "virtualInternships": [
+    { "org": "PwC Switzerland (Forage)", "title": "Power BI Job Simulation", "year": "2026", "text": "Created interactive Power BI dashboards and analyzed business data to present insights and recommendations." },
+    { "org": "Tata Group (Forage)", "title": "Data Visualisation: Empowering Business with Effective Visualization", "year": "2026", "text": "Practiced framing business questions, creating visualizations, and communicating insights for business decision-making." }
+  ],
+  "education": [
+    { "degree": "Master of Computer Applications (MCA)", "school": "K. K. Wagh Institute of Engineering Education and Research, Nashik", "period": "2024 – 2026", "score": "CGPA: 7.52" },
+    { "degree": "Bachelor of Computer Science (B.Sc.(CS))", "school": "Commerce Management and Computer Science College, Nashik", "period": "2021 – 2024", "score": "CGPA: 7.03" }
+  ]
+}
