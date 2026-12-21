@@ -29,7 +29,8 @@ export default function Home() {
           <div className="hero-grid">
             <div>
               <span className="pill"><span className="dot" /> Open to entry-level data analyst roles</span>
-              <h1>Hi, I&apos;m <span className="grad">{SITE.name}</span>.<br />{SITE.role}.</h1>
+              <h1>Hi, I&apos;m <span className="grad">{SITE.name}</span></h1>
+              <p className="role">{SITE.role}</p>
               <p className="lead">{SITE.tagline}</p>
               <div className="actions">
                 <Link className="btn" href="/projects">View projects <Arrow /></Link>
