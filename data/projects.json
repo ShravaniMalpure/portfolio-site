@@ -44,7 +44,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "retailiq-sales-analytics",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Grocery Staples and Snacks & Beverages lost the most margin from 2024 to 2025 (about 11 and 9 points)."
   },
   {
     "num": "02",
@@ -82,7 +83,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "finsight-financial-analytics",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "All three processors reconcile 94.3% to 94.6% of INR transactions; late settlement is a major exception type (4,391 cases)."
   },
   {
     "num": "03",
@@ -125,7 +127,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "opspulse-logistics-ops",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Hub Cedar delivers on time 87.6% of the time, well below the 92% to 95% seen at the other hubs."
   },
   {
     "num": "04",
@@ -170,7 +173,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "churn-retention-analysis",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Promo subscribers' monthly cancellation rate spikes to 14.5% in tenure month 3, when full price starts."
   },
   {
     "num": "05",
@@ -211,7 +215,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "hr-workforce-attrition",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Turnover is highest among staff with under 6 months' tenure (50.5%) and in Customer Support (45.7%)."
   },
   {
     "num": "06",
@@ -253,7 +258,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "rfm-customer-segmentation",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Champions are 24% of scored customers but bring 61% of net value."
   },
   {
     "num": "07",
@@ -294,7 +300,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "marketing-roi-funnel",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Every paid channel clears the 2.5 break-even ROAS, from display (3.11) to affiliate (5.56)."
   },
   {
     "num": "08",
@@ -335,7 +342,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "indian-stock-dashboard",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "SIMENERGY has the highest cumulative return, while SIMTECH suffers the deepest drawdown (about 60%)."
   },
   {
     "num": "09",
@@ -360,15 +368,15 @@
     ],
     "images": [
       {
-        "src": "/projects/excel-mis/summary.png",
+        "src": "/projects/excel-mis/summary-v2.png",
         "caption": "Summary sheet"
       },
       {
-        "src": "/projects/excel-mis/targets_vs_actual.png",
+        "src": "/projects/excel-mis/targets_vs_actual-v2.png",
         "caption": "Targets vs actual with conditional formats"
       },
       {
-        "src": "/projects/excel-mis/charts.png",
+        "src": "/projects/excel-mis/charts-v2.png",
         "caption": "Charts sheet"
       }
     ],
@@ -376,7 +384,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "excel-mis-reporting",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "November revenue closed 7.2% below target, with the South region furthest behind (-15.5%)."
   },
   {
     "num": "10",
@@ -416,7 +425,8 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "sql-business-case-study",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "Fashion has the highest unit refund rate (12.1%), compared with 1.6% for Books."
   },
   {
     "num": "11",
@@ -452,6 +462,7 @@
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "data-quality-etl-toolkit",
-    "liveDemo": null
+    "liveDemo": null,
+    "insight": "2 of 12 simulated daily batches broke quality thresholds and were blocked."
   }
 ]

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { SITE, isPlaceholder } from "@/lib/data";
+import { SITE, INITIALS, RESUME_PDF } from "@/lib/data";
 import { iconFor } from "./Icons";
 
 export default function Footer() {
@@ -9,32 +9,31 @@ export default function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div>
-            <Link href="/" className="brand"><span className="logo">{SITE.name.split(" ").map((w) => w[0]).join("")}</span><span>{SITE.name}</span></Link>
+            <Link href="/" className="brand"><span className="logo">{INITIALS}</span><span>{SITE.name}</span></Link>
             <p>{SITE.role} based in {SITE.location}. Excel, SQL and Power BI.</p>
           </div>
           <div>
-            <h4>Explore</h4>
+            <h2 className="fh">Explore</h2>
             <ul>
               <li><Link href="/#about">About</Link></li>
               <li><Link href="/#skills">Skills</Link></li>
               <li><Link href="/projects">Projects</Link></li>
               <li><Link href="/#experience">Experience</Link></li>
+              <li><Link href="/#education">Education</Link></li>
             </ul>
           </div>
           <div>
-            <h4>Get in touch</h4>
+            <h2 className="fh">Get in touch</h2>
             <ul>
               <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
               <li>{SITE.location}</li>
-              <li><a href="/Shravani-Malpure-Data-Analyst-Resume.pdf">Download resume</a></li>
+              <li><a href={RESUME_PDF} download>Download resume</a></li>
             </ul>
           </div>
           <div>
-            <h4>Elsewhere</h4>
+            <h2 className="fh">Elsewhere</h2>
             <div className="socials">
-              {SITE.social.map((s) => isPlaceholder(s.url)
-                ? null
-                : <a key={s.label} href={s.url} aria-label={s.label} title={s.label} target={s.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">{iconFor(s.label)}</a>)}
+              {SITE.social.map((s) => <a key={s.label} href={s.url} aria-label={s.label} title={s.label} target={s.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">{iconFor(s.label)}</a>)}
             </div>
           </div>
         </div>

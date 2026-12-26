@@ -9,13 +9,13 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
   const shown = cat === "All" ? projects : projects.filter((p) => p.category === cat);
   return (
     <>
-      <div className="filters" role="tablist" aria-label="Filter projects">
+      <div className="filters" role="group" aria-label="Filter projects by category">
         {cats.map((c) => (
-          <button key={c} className={c === cat ? "chip on" : "chip"} onClick={() => setCat(c)}>{c}</button>
+          <button key={c} type="button" aria-pressed={c === cat} className={c === cat ? "chip on" : "chip"} onClick={() => setCat(c)}>{c}</button>
         ))}
       </div>
       <div className="grid">
-        {shown.map((p) => <ProjectCard key={p.slug} p={p} />)}
+        {shown.map((p) => <ProjectCard key={p.slug} p={p} level={2} />)}
       </div>
     </>
   );

@@ -17,3 +17,12 @@ export const iconFor = (label: string) => {
   if (l.includes("resume")) return <File />;
   return <Link />;
 };
+export const Sheet = () => <svg {...P}><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg>;
+export const Db = () => <svg {...P}><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>;
+export const Bars = () => <svg {...P}><path d="M4 20V12M10 20V4M16 20v-6M22 20H2"/></svg>;
+export const Code = () => <svg {...P}><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"/></svg>;
+export const Scatter = () => <svg {...P}><path d="M3 3v18h18"/><circle cx="8" cy="15" r="1.600"/><circle cx="12" cy="9" r="1.600"/><circle cx="18" cy="12" r="1.600"/><circle cx="18" cy="5" r="1.600"/></svg>;
+export const LineChart = () => <svg {...P}><path d="M3 3v18h18M7 15l4-5 3 3 6-7"/></svg>;
+export const Copy = () => <svg {...P}><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>;
+export const Pin = () => <svg {...P}><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>;
+export const SKILL_ICONS: Record<string, () => React.JSX.Element> = { sheet: Sheet, db: Db, bars: Bars, code: Code, scatter: Scatter, line: LineChart };
