@@ -6,6 +6,7 @@
         "Advanced MS Excel",
         "Power BI",
         "SQL",
+        "Python",
         "Google Sheets",
         "MS PowerPoint",
         "MS Outlook"
@@ -101,12 +102,14 @@
   ],
   "experience": [
     {
-      "title": "Software Engineer Intern (Trainee)",
-      "org": "Sumago Infotech Pvt. Ltd.",
-      "period": "Jan 2026 – Jun 2026",
+      "title": "Software Engineer Intern",
+      "org": "Sumago Infotech Pvt. Ltd., Nashik",
+      "period": "Jan 2026 – June 2026",
       "points": [
-        "Completed hands-on training in software development using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).",
-        "Managed structured data and performed database queries/operations to support application reporting and backend reliability."
+        "Organized and validated project-related data across multiple development tasks to maintain data accuracy and consistency.",
+        "Used structured Excel sheets to track project information, organize records, and support reporting activities.",
+        "Reviewed application requirements and analyzed workflow data to identify inconsistencies and support process improvements.",
+        "Collaborated with team members to document project workflows, track progress, and improve reporting efficiency."
       ]
     }
   ],
@@ -115,13 +118,13 @@
       "org": "PwC Switzerland (Forage)",
       "title": "Power BI Job Simulation",
       "year": "2026",
-      "text": "Created interactive Power BI dashboards and analyzed business data to present insights and recommendations."
+      "text": "Practiced business data analysis and dashboard development using Power BI."
     },
     {
       "org": "Tata Group (Forage)",
       "title": "Data Visualisation: Empowering Business with Effective Visualization",
       "year": "2026",
-      "text": "Practiced framing business questions, creating visualizations, and communicating insights for business decision-making."
+      "text": "Practiced framing business questions, interpreting data, and presenting visual insights."
     }
   ],
   "education": [
@@ -143,8 +146,8 @@
       "name": "Advanced Excel",
       "icon": "sheet",
       "text": "Interactive dashboards, KPI tracking and formula-driven MIS workbooks.",
-      "proof": "excel-mis",
-      "proofLabel": "Excel MIS reporting"
+      "proof": "#dashboards",
+      "proofLabel": "Sales dashboard"
     },
     {
       "name": "SQL",
@@ -161,18 +164,11 @@
       "proofLabel": "Mobile sales dashboard"
     },
     {
-      "name": "Python (Basics)",
+      "name": "Python",
       "icon": "code",
-      "text": "Data cleaning and analysis with pandas in portfolio projects.",
+      "text": "Used with pandas in portfolio projects to prepare and analyze data.",
       "proof": "churn-retention",
       "proofLabel": "Churn analysis"
-    },
-    {
-      "name": "Tableau",
-      "icon": "scatter",
-      "text": "Visual analytics and interactive views for exploring data.",
-      "proof": "",
-      "proofLabel": ""
     },
     {
       "name": "Data Visualization",
@@ -180,6 +176,13 @@
       "text": "Choosing clear charts and explaining what they mean for a decision.",
       "proof": "marketing-roi",
       "proofLabel": "Marketing ROI charts"
+    },
+    {
+      "name": "MIS Reporting",
+      "icon": "scatter",
+      "text": "Actual vs target reporting with exceptions and reconciliation checks.",
+      "proof": "excel-mis",
+      "proofLabel": "Excel MIS reporting"
     }
   ],
   "certifications": [

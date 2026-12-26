@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="foot-grid">
           <div>
             <Link href="/" className="brand"><span className="logo">{INITIALS}</span><span>{SITE.name}</span></Link>
-            <p>{SITE.role} based in {SITE.location}. Excel, SQL and Power BI.</p>
+            <p>{SITE.role} based in {SITE.location}. Excel, Power BI, SQL and Python.</p>
           </div>
           <div>
             <h2 className="fh">Explore</h2>

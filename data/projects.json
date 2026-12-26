@@ -3,7 +3,7 @@
     "num": "01",
     "slug": "retailiq",
     "folder": "01-retailiq",
-    "title": "Retail Sales, Margin & Inventory Analytics",
+    "title": "RetailIQ: Retail Sales, Margin & Inventory Analytics",
     "category": "SQL & Data Modeling",
     "summary": "A multi-location retail analytics project that shows which products and stores drive profit, what is eroding margin, where stockouts and overstock risk sit, and what to reorder first.",
     "highlights": [
@@ -51,7 +51,7 @@
     "num": "02",
     "slug": "finsight",
     "folder": "02-finsight",
-    "title": "Payment Reconciliation Analytics",
+    "title": "FinSight: Payment Settlement Reconciliation Analytics",
     "category": "SQL & Data Modeling",
     "summary": "Reconciles four sources (payments, settlement lines, refunds, bank ledger) for a fictional payment processor, labels every mismatch with a reason code, and ranks unresolved items for review.",
     "highlights": [
@@ -84,7 +84,7 @@
     "status": "complete",
     "repoName": "finsight-financial-analytics",
     "liveDemo": null,
-    "insight": "All three processors reconcile 94.3% to 94.6% of INR transactions; late settlement is a major exception type (4,391 cases)."
+    "insight": "Late settlement is the largest exception type: 4,688 of 6,923 queued items."
   },
   {
     "num": "03",
@@ -112,7 +112,7 @@
     "images": [
       {
         "src": "/projects/opspulse/01_carrier_on_time.png",
-        "caption": "On-time rate by carrier"
+        "caption": "On-time rate by carrier (raw, before service-mix adjustment)"
       },
       {
         "src": "/projects/opspulse/02_hub_on_time.png",
@@ -123,12 +123,12 @@
         "caption": "Failed-delivery reasons Pareto"
       }
     ],
-    "caveat": "Charts were drawn from the project's real query outputs. The .pbix file is not included.",
+    "caveat": "Charts were drawn from the project's real query outputs. The .pbix file is not included and Power BI was not run.",
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "opspulse-logistics-ops",
     "liveDemo": null,
-    "insight": "Hub Cedar delivers on time 87.6% of the time, well below the 92% to 95% seen at the other hubs."
+    "insight": "BulkMove leads on raw on-time rate (96.6%) but ranks last once its service mix is adjusted for."
   },
   {
     "num": "04",
@@ -301,7 +301,7 @@
     "status": "complete",
     "repoName": "marketing-roi-funnel",
     "liveDemo": null,
-    "insight": "Every paid channel clears the 2.5 break-even ROAS, from display (3.11) to affiliate (5.56)."
+    "insight": "At an assumed 40% margin, every paid channel clears the 2.5 break-even ROAS, from display (3.11) to affiliate (5.56)."
   },
   {
     "num": "08",
@@ -339,11 +339,11 @@
       }
     ],
     "caveat": "Prices are simulated for fictional symbols, not real market data.",
-    "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
+    "dataNote": "All prices are simulated for fictional symbols. Differences between symbols are outcomes of one random seed, not findings about any market.",
     "status": "complete",
     "repoName": "indian-stock-dashboard",
     "liveDemo": null,
-    "insight": "SIMENERGY has the highest cumulative return, while SIMTECH suffers the deepest drawdown (about 60%)."
+    "insight": "Across the simulated symbols, total return ranges from -44% to +277%, with a worst drawdown of -61%."
   },
   {
     "num": "09",
@@ -362,6 +362,7 @@
       "Advanced Excel",
       "Python",
       "pandas",
+      "XlsxWriter",
       "openpyxl",
       "LibreOffice (verification)",
       "pytest"
@@ -380,12 +381,12 @@
         "caption": "Charts sheet"
       }
     ],
-    "caveat": "Previews are LibreOffice renders of the generated workbook. A fictional company is used.",
+    "caveat": "Previews are LibreOffice renders of the generated workbook. A fictional company is used. The South gap comes from how the synthetic targets were generated.",
     "dataNote": "All data in this project is synthetic (simulated with a fixed seed). Findings demonstrate analysis method on planted patterns, not facts about any real business.",
     "status": "complete",
     "repoName": "excel-mis-reporting",
     "liveDemo": null,
-    "insight": "November revenue closed 7.2% below target, with the South region furthest behind (-15.5%)."
+    "insight": "The workbook shows November revenue 7.2% below target and isolates the South region as the largest gap (-15.5%)."
   },
   {
     "num": "10",

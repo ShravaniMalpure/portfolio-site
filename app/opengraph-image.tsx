@@ -11,7 +11,7 @@ export default function OG() {
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 90, background: "#0b1726", color: "#fff" }}>
         <div style={{ fontSize: 34, color: "#5eead4" }}>{SITE.role}</div>
         <div style={{ fontSize: 88, marginTop: 16 }}>{SITE.name}</div>
-        <div style={{ fontSize: 34, marginTop: 28, color: "#b6c2d4" }}>Excel · SQL · Power BI · Data Visualization</div>
+        <div style={{ fontSize: 34, marginTop: 28, color: "#b6c2d4" }}>Advanced Excel · Power BI · SQL · Python</div>
       </div>
     ),
     size,

@@ -39,8 +39,11 @@ export default function Home() {
               <Avatar />
               <div><strong>{SITE.name}</strong><span>{SITE.role}</span></div>
             </div>
-            <h1>Data Analyst who turns raw data into <em>clear decisions.</em></h1>
+            <h1>Data Analyst turning raw data into <em>clear answers.</em></h1>
             <p className="lead">{SITE.tagline}</p>
+            <ul className="hero-skills" aria-label="Key skills">
+              {["Advanced Excel", "Power BI", "SQL", "Python"].map((s) => <li key={s}>{s}</li>)}
+            </ul>
             <div className="actions">
               <Link className="btn" href="/projects">View projects <Arrow /></Link>
               <a className="btn ghost" href={RESUME_PDF} download><File /> Download resume</a>
@@ -75,7 +78,7 @@ export default function Home() {
           <ul className="stats">
             <li><strong>{PROJECTS.length}</strong><span>analytics projects with code on GitHub</span></li>
             <li><strong>{RESUME.projectsFromResume.length}</strong><span>Excel and Power BI dashboards</span></li>
-            <li><strong>{RESUME.virtualInternships.length}</strong><span>virtual internships: PwC and Tata (Forage)</span></li>
+            <li><strong>{RESUME.virtualInternships.length}</strong><span>job simulations: PwC and Tata (Forage)</span></li>
             <li><strong>MCA 2026</strong><span>CGPA 7.52, K. K. Wagh, Nashik</span></li>
           </ul>
         </div>
@@ -173,7 +176,7 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
-          <h3 className="sub">Virtual internships and certification</h3>
+          <h3 className="sub">Job simulations and certification</h3>
           <div className="three">
             {[...RESUME.virtualInternships.map((v) => ({ org: v.org, title: v.title, year: v.year, text: v.text })),
               ...RESUME.certifications.map((c) => ({ org: c.issuer, title: c.name, year: c.year, text: c.text }))].map((v, i) => (

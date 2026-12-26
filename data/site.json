@@ -1,9 +1,9 @@
 {
   "_note": "Edit this file to change your name, links and contact details.",
   "name": "Shravani Malpure",
-  "role": "Entry-level Data Analyst",
-  "tagline": "I clean, analyze and visualize data with Excel, SQL and Power BI, so teams can make decisions with confidence.",
-  "summary": "Entry-level Data Analyst with a strong foundation in Excel, MIS reporting, Power BI, and SQL. Skilled in cleaning, analyzing, and visualizing data to generate insights and support data-driven decision making. Interested in collaborating on meaningful analytical work in fast-paced environments.",
+  "role": "Data Analyst",
+  "tagline": "I clean, analyze and visualize data with Advanced Excel, Power BI, SQL and Python, so teams can make decisions with confidence.",
+  "summary": "Data Analyst with a strong foundation in SQL, Python, Excel, and Power BI. Skilled in cleaning, analyzing, and visualizing data to generate insights and support data-driven decision-making. Interested in collaborating on meaningful analytical work in fast-paced environments.",
   "email": "shravanimalpure11@gmail.com",
   "location": "Nashik, India",
   "siteUrl": "https://portfolio-site-mu-six-97.vercel.app",
@@ -31,7 +31,7 @@
   ],
   "githubUsername": "ShravaniMalpure",
   "about": [
-    "I'm an entry-level Data Analyst and MCA (2026) graduate from Nashik, with a strong foundation in Excel, MIS reporting, Power BI and SQL. I clean, analyze and visualize data to turn it into insights that support decisions.",
+    "I'm an entry-level Data Analyst and MCA (2026) graduate from Nashik, with a foundation in SQL, Excel, Power BI, Python and MIS reporting. I clean, analyze and visualize data to turn it into insights that support decisions.",
     "My goal is to join a data team where I can contribute to meaningful analytical work in a fast-paced environment, and keep deepening my SQL, Python and dashboarding skills."
   ]
 }
