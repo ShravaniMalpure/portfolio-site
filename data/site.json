@@ -9,11 +9,11 @@
   "siteUrl": "https://REPLACE_ME.vercel.app",
   "social": [
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shravani-malpure", "placeholder": false },
-    { "label": "GitHub", "url": "https://github.com/Shravani1001", "placeholder": false },
+    { "label": "GitHub", "url": "https://github.com/ShravaniMalpure", "placeholder": false },
     { "label": "Email", "url": "mailto:shravanimalpure11@gmail.com", "placeholder": false },
     { "label": "Resume (PDF)", "url": "/Shravani-Malpure-Data-Analyst-Resume.pdf", "placeholder": false },
     { "label": "Kaggle", "url": "https://www.kaggle.com/REPLACE_ME", "placeholder": true },
     { "label": "Tableau / Power BI Public", "url": "https://REPLACE_ME", "placeholder": true }
   ],
-  "githubUsername": "Shravani1001"
+  "githubUsername": "ShravaniMalpure"
 }
